@@ -1,0 +1,21 @@
+name: ScoutEnchantment
+version: '${project.version}'
+main: dev.vanillamine.scout.ScoutPlugin
+api-version: '1.21'
+author: vanillamine
+description: A trident enchantment that pulls you when thrown
+
+commands:
+  scout:
+    description: Give yourself a trident with Scout enchantment
+    usage: /<command> [level]
+    permission: scout.command
+    permission-message: You don't have permission to use this command
+
+permissions:
+  scout.command:
+    description: Allows using the /scout command
+    default: op
+  scout.use:
+    description: Allows using the Scout enchantment
+    default: true
